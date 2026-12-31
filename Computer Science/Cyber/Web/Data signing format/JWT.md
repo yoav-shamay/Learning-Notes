@@ -41,3 +41,4 @@ Private key is used to generate the signature and the public key to validate.
 No signature.
 ## Tricks
 - set algorithm to `none`, it disables the signature and if the server doesn't check it will allow modifications. https://www.gavinjl.me/edit-jwt-online-alg-none/
+- You can brute force key using [[hashcat]], autodetects mode, payload is just the JWT itself

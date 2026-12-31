@@ -10,7 +10,7 @@ If you want something different do `-fs <normal size>` (with the other parameter
 `sudo nmap -vv <site-addr> -p 80 --script=http-brute --script-args 'http-brute.path=<page-path>'`
 ## Wordlists
 Assumes `seclists` is installed.
-- Site paths - initial, including extensions - `/usr/share/seclists/Discovery/Web-Content/common.txt`
+- Site paths - initial, including extensions - `/snap/seclists/current/Discovery/Web-Content/common.txt`
 - Site paths without extensions (directories for example) - `/usr/share/dict/directory-list-2.3-small.txt` on arch (or `medium/large`)
-- Bigger than `common.txt` - `/usr/share/seclists/Discovery/Web-Content/big.txt`
-- url parameters - `/usr/share/seclists/Discovery/Web-Content/burp-parameter-names.txt`
+- Bigger than `common.txt` - `/snap/seclists/current/Discovery/Web-Content/big.txt`
+- url parameters - `/snap/seclists/current/Discovery/Web-Content/burp-parameter-names.txt`

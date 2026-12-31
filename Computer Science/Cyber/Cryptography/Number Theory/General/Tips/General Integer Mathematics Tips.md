@@ -4,3 +4,5 @@
 - Given $a^2 = b^2 \mod{n}$ which is non trivial (most likely) you can factor n
 - Like RSA, in general, you can take the $n$th root of $x$ on a finite group by raising to the $n^{-1} \pmod{\text{order}}$ power, if $\gcd(n, order) = 1$, where $order$ is the order of the element you raised, which should be equal to the order of $x$ when the conditions apply.
 - This works for a lot of stuff - numbers mod $p$, matrices, and probably other stuff.
+- If you have a number that is close to a square (less than $\sqrt{n}$ )  you can take floor / ceil of square root to recover the square. The range can be extended with some brute force above / below. This also applies to higher exponents, with at most (some constant times) $n^{(e-1)/e}$ differrnce
+- If you have something modulo $M$ you also have it mod every divisor of $M$ - picking a smaller modulos might be useful

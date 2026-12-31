@@ -7,7 +7,7 @@ For a given $x$,$y$ the set $\lambda x + (1 - \lambda)y$ is called the interval 
 - If $|A| \leq 1$, then $A$ is convex
 - If $A_1, ..., A_k$ are convex then $A_1 \cap ... \cap A_k$ is convex.
 - A box $I_1 \times ... \times I_k$ for $I_1, ..., I_k$ real intervals is convex.
-- An open / closed ball is convex
+- Any ball is convex
 Given $\varphi : R^k \to R$ affine, those sets are convex:
 - $\{x \in R^k | \varphi(x) < \alpha \}$
 - $\{x \in R^k | \varphi(x) \leq \alpha \}$

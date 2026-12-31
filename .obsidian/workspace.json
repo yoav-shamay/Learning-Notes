@@ -11,14 +11,14 @@
             "id": "0753d2617a1db5e1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Math/Calculus 3/Higher Dimension Geometry/Affine Functions.md",
+                "bFile": "Math/Calculus 3/Higher Dimension Geometry/Affine Functions.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "GDB Python API"
+              "icon": "diff",
+              "title": "Diff: Affine Functions  (Working Tree)"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "small_roo",
+                "query": "pwntools in python",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
+                "file": "Math/Topology/Metric Spaces/Definitions on Sets and Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
+                "file": "Math/Topology/Metric Spaces/Definitions on Sets and Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -158,7 +158,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,44 +195,44 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4840b2f1079780f1",
+  "active": "0753d2617a1db5e1",
   "lastOpenFiles": [
-    "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB.md",
-    "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Affine Functions.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Affine Subspaces.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Definitions on Functions.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Polar Form.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Isometries.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Cross Product.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Convex Sets.md",
-    "Math/Calculus 3/Higher Dimension Geometry/Balls.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/SROP.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/ROP.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/Overwriting malloc and free hooks.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/ret2dlresolve.md",
+    "Computer Science/Cyber/Binary Exploitation/Tools/libc database.md",
+    "Computer Science/Cyber/Binary Exploitation/Tools/defuse.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/glibc Heap/Common mistakes in Heap.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/glibc Heap/Chunk Structure.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/glibc Heap/Bins.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/glibc Heap/Arenas.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/VDSO and vsyscall.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/Stack on Program Startup.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/Reading method details.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/Protection Mechanisms.md",
+    "Computer Science/Cyber/Binary Exploitation/Theory/Auxiliary Vector.md",
+    "Computer Science/Cyber/Binary Exploitation/Techniques/Analysing Crashes.md",
+    "Computer Science/Cyber/Binary Exploitation/Shellcodes/Shellcode NOP padding.md",
+    "Computer Science/Cyber/Binary Exploitation/Shellcodes/Getting Shellcodes.md",
+    "Computer Science/Cyber/Binary Exploitation/Shellcodes/Useful shellcodes.md",
+    "Computer Science/Cyber/Binary Exploitation/Shellcodes/Generating Alphanumeric Shellcode.md",
+    "Computer Science/Cyber/Binary Exploitation/Tools/Pwntools in python.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/Format String Attack.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/Getting library leaks.md",
+    "Computer Science/Cyber/Assembly/Lazy Binding.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/Running Shellcode.md",
+    "Computer Science/Cyber/Binary Exploitation/Attacks/Writing to proc mem file.md",
+    "Math/Calculus 3/Euclid Spaces",
+    "Math/Topology/Metric Spaces",
+    "Math/Topology",
     "Math/Calculus 3/Higher Dimension Geometry",
-    "Math/Ring Theory/Polynomials on Unique Factorization Domains.md",
     "Math/Calculus 3",
-    "Computer Science/Cyber/Cryptography/Old Ciphers and Encodings/Substitution Cipher.md",
-    "Computer Science/Cyber/Cryptography/Hashes/Attacks/Floyd's cycle-finding algorithm.md",
-    "Computer Science/Cyber/Cryptography/Number Theory/General/Implementations/Python/Polynomials in sagemath.md",
-    "Computer Science/Cyber/Cryptography/Number Theory/General/Algorithms/Coppersmith Method.md",
-    "Computer Science/Cyber/Jail/Python Jail Escape.md",
-    "Computer Science/Cyber/Jail/PHP Jail Escape.md",
-    "Computer Science/Cyber/Jail/General Tips.md",
-    "Computer Science/Cyber/Jail/Bash Jail Escape.md",
-    "Computer Science/Cyber/Forensics/Steganography.md",
-    "Computer Science/Cyber/Forensics/Printer Dots.md",
-    "Computer Science/Cyber/Forensics/Windows/Common Apps/Slack Data.md",
-    "Computer Science/Cyber/Forensics/Windows/Common Apps/Zoom Data.md",
-    "Computer Science/Cyber/Forensics/Windows/Common Apps/Browser data.md",
-    "Computer Science/Cyber/Forensics/Windows/Connected USB Devices.md",
-    "Computer Science/Cyber/Forensics/Windows/Clipboard History.md",
     "Math/Number Theory/Continued Fractions Image.png",
     "Math/Algebra",
     "Math/Differential Equations/Ordinary Differential Equations/First Order ODEs/~syncthing~Other Special Equation Types.md.tmp",
     "Math/Linear Algebra 2/Inner Product Spaces/~syncthing~Inner product space.md.tmp",
     "Math/Linear Algebra 2/Inner Product Spaces/~syncthing~Infinite Orthonormal Systems.md.tmp",
-    "Math/Linear Algebra 2/Inner Product Spaces/~syncthing~Continuous Functions Space.md.tmp",
-    "Math/Differential Equations/Ordinary Differential Equations/~syncthing~Sturm-Liouville Problems.md.tmp",
-    "Math/Differential Equations/Ordinary Differential Equations/~syncthing~Wronskian.md.tmp",
-    "Math/Differential Equations/Ordinary Differential Equations/Linear ODEs"
+    "Math/Linear Algebra 2/Inner Product Spaces/~syncthing~Continuous Functions Space.md.tmp"
   ]
 }

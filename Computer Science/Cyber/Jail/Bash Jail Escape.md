@@ -52,6 +52,7 @@ In case there are multiple challenges in the machine and you can get a shell wit
 - `. flag.txt` - equivalent to `source`
 - `more flag.txt`
 - `less flag.txt`
+- `tac flag.txt` - prints lines in reverse order
 ## Getting a normal shell
 Works if the limitations are in the shell and not a wrapper.
 - `bash`

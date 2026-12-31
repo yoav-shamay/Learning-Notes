@@ -1,4 +1,5 @@
 A function $\varphi: R^k \to R^l$ is affine if it's the sum of a constant function and a linear function, $\varphi(x) = f(x) + b$ for a linear function $f$.
+Therefore it can also be written as $\varphi(x) = Ax + b$.
 In other words, $\varphi = \tau_b \circ f$, where $\tau_b(x) = x + b$ (a translation).
 ## Properties
 - A function $\varphi$ is affine iff $\varphi(x) - \varphi(0)$ is linear.

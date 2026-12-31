@@ -34,5 +34,8 @@ The idea is that `union` takes the column names from the left query
 - You can build strings using `char(ascii1, ascii2, ...)` and `concat(a, b, ...) or a || b || c`. note that functions has a limited amount of arguments they can get.
 - list of scalar functions: https://sqlite.org/lang_corefunc.html
 - You can create a blob using `x'aabb'` (hex encoding)
+### Postgres
+`query_to_xml` can run query from string which can be built using `||` for concat or other stuff
+Use `query_to_xml(q, true, true, '')::text` to extract the text of the query
 ## Getting RCE
 https://medium.com/@0x3adly/from-sql-injection-to-rce-leveraging-vulnerability-for-maximum-impact-2fb356907eed

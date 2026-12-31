@@ -1,0 +1,2 @@
+- Write to `/proc/self/mem` a shellcode
+- If it's PIE, reading from `/proc/self/maps` can give base address

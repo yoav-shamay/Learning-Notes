@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Math/Probability/Wald's Identity.md",
+                "file": "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB Python API.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wald's Identity"
+              "title": "GDB Python API"
             }
           }
         ]
@@ -176,6 +176,10 @@
   },
   "active": "6592677190b70a9e",
   "lastOpenFiles": [
+    "Computer Science/Cyber/Cryptography/Number Theory/General/Tips/General Integer Mathematics Tips.md",
+    "Computer Science/Cyber/Cryptography/Number Theory/General/Tips/Matrices Tips.md",
+    "Computer Science/Cyber/Cryptography/Number Theory/General/Tips/Modified RSA Tips.md",
+    "Math/Probability/Wald's Identity.md",
     "Math/Miscellaneous/Rubik's Cube.md",
     "Math/Graph Theory/Hall Marriage Theorem.md",
     "Computer Science/Cyber/Networks/Internet Model/IP address.md",
@@ -184,7 +188,6 @@
     "Computer Science/Cyber/Reverse Engineering/Tools/Dynamic/GDB.md",
     "Computer Science/Cyber/Forensics/Tools/Virustotal.md",
     "Computer Science/Cyber/Forensics/Tools/Wireshark.md",
-    "Computer Science/Cyber/Cryptography/Number Theory/General/Tips/Modified RSA Tips.md",
     "Computer Science/Cyber/Cryptography/Number Theory/General/Algorithms/Square root mod prime.md",
     "Computer Science/Cyber/AI/Prompt Injection.md"
   ]

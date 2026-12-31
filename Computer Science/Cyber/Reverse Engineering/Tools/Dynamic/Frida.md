@@ -127,8 +127,8 @@ pid = frida.spawn(["file"])
 ```
 You can add parameters (and therefore execute any shell command) by putting them as additional elements in the list.
 ### Attaching
-
+TODO
 ### Injecting script
-
+TODO
 ## On Android
 TODO write how to inject scripts and similar on android.

@@ -1,9 +1,12 @@
 A library that allows for symbolic execution.
 ## Initialization
 ```python
-import angr, claripy
+import angr
+claripy = angr.claripy
 project = angr.Project(FILE_NAME, auto_load_libs=False)
 ```
+### Definining base address
+- Add `main_opts={"base_addr": 0x1234}` to `angr.Project` initialization 
 ## Defining symbolic variable
 ```python
 var = claripy.BVS("name", bit_length)
@@ -12,12 +15,18 @@ var = claripy.BVS("name", bit_length)
 ```python
 state = project.factory.blank_state(addr=0x1234) # default - in the middle of logic or something, no additional setup
 state = project.factory.entry_state() # real start of binary
-state = project.factory.call_state(0x1234, arg1, arg2, arg3) # calling a function
+state = project.factory.call_state(0x1234, arg1, arg2, arg3) # calling a function, no extra initialization
+```
+### Symbolic / Given Stdin
+```python
+var = claripy.BVS('stdin', 8 * <byte count>)
+state = project.factory.entry_state(stdin=var) # can be a BVS or a string
 ```
 ### Additional options
 To each one you can add a `add_options=[opt1,opt2]` for additional options
 - `angr.options.ZERO_FILL_UNCONSTRAINED_MEMORY` - treat uninitialized memory as zero instead of symbolically.
 - `angr.options.ZERO_FILL_UNCONSTRAINED_REGISTERS` - same for registers
+
 ## Configuring state
 Can be done to entry state.
 https://docs.angr.io/en/latest/core-concepts/states.html
@@ -42,13 +51,15 @@ simgr.explore(find=0x1234, avoid=0x5678) # reach 0x1234 without reaching 0x5678
 simgr.explore(find=0x1234, avoid=[0x5678, 0x9abc]) # reach 0x1234 without reaching 0x5678 or 0x9abc
 
 def is_valid(state):
-	return state.mem[0x1234].uint32_t = 0x5678
+	return state.mem[0x1234].uint32_t == 0x5678 # TODO doesn't work?
 
 def is_invalid(state):
-	retrun state.mem[0x5678].char = 0x34
+	return state.mem[0x5678].char == 0x34 # TODO doesn't work?
 simgr.explore(find=is_valid,avoid=is_invalid)
 ```
 Each of `find`, `avoid` can be a number (win/lose when reaching this), list (win/lose when reaching any of this) or a function (win/lose when this returns True)
+### Stdout 
+Using `out = state.posix.dump(1)` in an `is_valid` / `is_invalid` function will contain stdout.
 ## Getting solution
 ```python
 if simgr.found:
@@ -56,6 +67,7 @@ if simgr.found:
 	solver = solution.solver
 	# getting value of a symbolic variable
 	value = solver.eval(symbolic_var)
+	value = solver.eval(symbolic_var, cast_to=type) # int / bytes / etc
 else:
 	print("No Solution Found")
 	print(simgr.errored) # print errors that happebed
@@ -88,7 +100,8 @@ for _ in range(100):
 ```
 ## Tips
 - Try to simplify the logic for the solver, for example skipping parsing steps and placing the result directly in the memory. Try to use the solver only for the necessary logic, starting as late as possible and ending as early as possible.
-- Running `solver.simplify()` after adding constraints 
+- Running `solver.simplify()` after adding constraints can make it work
 ## Troubleshooting
 - printing `simgr.errored` can show errors that happened during the execution
 - PIE base address is always `0x400000` even when IDA shows stuff with a bunch of 5
+TODO GUI

@@ -67,13 +67,10 @@ In case of PIE binaries it might still not work due to relocation changing the b
 The definitions are located in `ida-install-dir/plugins/hexrays_sdk/include/defs.h`
 - `HIBYTE` - highest value byte
 - `LOBYTE` - lowest value byte
-## Copying area from hex view
-Normal selection uses rectangles and can be annoying from middle of row
-- Select start byte.
-- Select Edit -> Begin Selection
-- Select end byte
-- Select Edit -> Export Data
-Don't worry if it shows weird rectangle, it will export the correct data.
+## Copying raw variable data
+Open the variable in IDA view and select it.
+Then press File -> Produce File -> Export Data
+C Unsigned char array (hex) can copy it as array
 ## Fixing IDA disassembly/decompilation
 ### Creating data array (prevent data split)
 if for some reason IDA detects wrongly a global array size and splits it in multiple variables, changing the type might won't be enough.
